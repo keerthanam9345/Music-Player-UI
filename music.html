@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music Player</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .player {
+            width: 320px;
+            background: palevioletred;
+            color: white;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .title {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .artist {
+            font-size: 14px;
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+
+        .album img {
+            width: 220px;
+            height: 220px;
+            border-radius: 25px;
+            object-fit: cover;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+
+        .progress {
+            margin: 25px 0 10px;
+            height: 4px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 5px;
+        }
+
+        .progress-bar {
+            width: 40%;
+            height: 100%;
+            background: white;
+            border-radius: 5px;
+        }
+
+        .time {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .controls button {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .controls button:hover {
+            transform: scale(1.2);
+        }
+
+        .play {
+            font-size: 28px;
+            background: white;
+            color: #7b56a3;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="player">
+
+    <div class="title">Naa Ready Tha Varava song</div>
+    <div class="artist">Vijay</div>
+
+    <div class="album">
+        <!-- Replace with Vijay image -->
+        <img src="Vijay exudes confidence in camouflage.png" alt="Vijay Album">
+    </div>
+
+    <div class="progress">
+        <div class="progress-bar"></div>
+    </div>
+
+    <div class="time">
+        <span>02:20</span>
+        <span>-00:58</span>
+    </div>
+
+    <div class="controls">
+        <button>⏮</button>
+        <button class="play">⏸</button>
+        <button>⏭</button>
+    </div>
+
+</div>
+
+</body>
+</html>
